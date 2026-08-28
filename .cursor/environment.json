@@ -1,0 +1,17 @@
+{
+  "name": "长生劫 · MkDocs 预览",
+  "install": "sudo apt-get update && sudo apt-get install -y python3.12-venv && python3 -m venv .venv && . .venv/bin/activate && pip install --upgrade pip && pip install -r requirements.txt",
+  "terminals": [
+    {
+      "name": "mkdocs",
+      "command": ". .venv/bin/activate && DISABLE_MKDOCS_2_WARNING=true mkdocs serve -a 0.0.0.0:8000",
+      "description": "MkDocs Material 本地预览服务（热重载），浏览器访问 http://localhost:8000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "mkdocs",
+      "port": 8000
+    }
+  ]
+}

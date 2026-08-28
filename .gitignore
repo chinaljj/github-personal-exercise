@@ -1,0 +1,9 @@
+# Python 虚拟环境
+.venv/
+
+# MkDocs 构建输出
+site/
+
+# Python 缓存
+__pycache__/
+*.pyc

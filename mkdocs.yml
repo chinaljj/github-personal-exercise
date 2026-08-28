@@ -1,0 +1,48 @@
+site_name: 长生劫
+site_description: 洪荒神话 × 凡人逆天 × 万古大局的长篇小说创作工程
+docs_dir: .
+
+plugins:
+  - same-dir
+  - search:
+      lang:
+        - zh
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 切换到夜间模式
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到日间模式
+  features:
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - 首页: README.md
+  - 故事背景设定: 故事背景.md
+  - 章节大纲: 章节大纲.md
+  - 第一卷 · 废墟与火种: 第一卷 废墟与火种.md
