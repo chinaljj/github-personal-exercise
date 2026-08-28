@@ -65,7 +65,8 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+      // threshold 必须为 0：卷宗等区块可能远高于视口，任何非零比例都可能永不达成。
+    }, { rootMargin: '0px 0px -48px 0px', threshold: 0 });
 
     revealTargets.forEach(function (element, index) {
       element.classList.add('reveal');
@@ -150,6 +151,9 @@
     volume1: { file: '第一卷 废墟与火种.md', title: '第一卷 · 废墟与火种' }
   };
 
+  /** 跳转到小节时在其上方留出的间距，目录高亮的容差与之对齐。 */
+  var HEADING_OFFSET = 12;
+
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.reader-tab'));
   var content = document.getElementById('reader-content');
   var tocList = document.getElementById('toc-list');
@@ -196,12 +200,14 @@
       link.className = 'lv' + heading.tagName.charAt(1);
       link.addEventListener('click', function (event) {
         event.preventDefault();
-        content.scrollTo({
-          top: heading.offsetTop - content.offsetTop - 12,
-          behavior: reduceMotion ? 'auto' : 'smooth'
-        });
+        // 窄屏下阅读区不再独立滚动，改由页面整体滚动。
         if (content.scrollHeight <= content.clientHeight + 4) {
           heading.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+        } else {
+          content.scrollTo({
+            top: heading.offsetTop - HEADING_OFFSET,
+            behavior: reduceMotion ? 'auto' : 'smooth'
+          });
         }
       });
       tocList.appendChild(link);
@@ -213,10 +219,11 @@
   var tocAnchors = [];
   function syncToc() {
     if (!tocAnchors.length) return;
-    var edge = content.scrollTop + 80;
+    // 容差刚好覆盖跳转时留出的顶部间距，避免紧随其后的小节抢走高亮。
+    var edge = content.scrollTop + HEADING_OFFSET + 8;
     var current = 0;
     tocAnchors.forEach(function (item, index) {
-      if (item.heading.offsetTop - content.offsetTop <= edge) current = index;
+      if (item.heading.offsetTop <= edge) current = index;
     });
     tocAnchors.forEach(function (item, index) {
       item.link.classList.toggle('active', index === current);
