@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>长生劫 · 洪荒神话 × 凡人逆天 × 万古大局</title>
+<meta name="description" content="《长生劫》——寿元有数，长生即窃，天地清算。守火人末裔身负天道本源「长生火」，从大清算后的废墟中崛起，卷入窃天之战遗留的万古大局。">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<canvas id="embers" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true">劫</span>
+    <span class="brand-text">长生劫</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#premise">核心设定</a>
+    <a href="#world">三界</a>
+    <a href="#power">境界</a>
+    <a href="#volumes">分卷</a>
+    <a href="#library">卷宗</a>
+  </nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="展开导航" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ================= 楔子 ================= -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">洪荒神话 × 凡人逆天 × 万古大局</p>
+      <h1 class="hero-title" aria-label="长生劫">
+        <span>长</span><span>生</span><span>劫</span>
+      </h1>
+      <p class="hero-sub">天地亦有寿数，众生皆是过客。</p>
+
+      <div class="tenets" role="list">
+        <div class="tenet" role="listitem"><b>寿元有数</b><i>天地寿元总池有限，三界众生共享</i></div>
+        <div class="tenet" role="listitem"><b>长生即窃</b><i>一人长生，则必有他人短寿</i></div>
+        <div class="tenet" role="listitem"><b>天地清算</b><i>每一万年，天道吞吸众生寿元以自补</i></div>
+      </div>
+
+      <blockquote class="hero-quote">
+        当诸神都成了窃贼，当长生成了诅咒，<br>
+        这天上地下，唯一干净的，只剩一个被灭族的守火人遗孤。<br>
+        <em>他带着一点火光，从废墟里爬出来。</em>
+      </blockquote>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">翻开卷宗</a>
+        <a class="btn" href="#premise">了解世界</a>
+      </div>
+
+      <dl class="stats">
+        <div><dt>五</dt><dd>卷</dd></div>
+        <div><dt>300</dt><dd>章</dd></div>
+        <div><dt>约 90</dt><dd>万字</dd></div>
+        <div><dt>900</dt><dd>年之期</dd></div>
+      </dl>
+    </div>
+    <p class="hero-vertical" aria-hidden="true">天若有寿　我欲逆之</p>
+  </section>
+
+  <!-- ================= 核心设定 ================= -->
+  <section class="section" id="premise">
+    <div class="section-head">
+      <p class="kicker">壹 · 缘起</p>
+      <h2>长生，是「窃」来的</h2>
+      <p class="lede">
+        太古之时天道完整，众生寿数由天道自然分配，生死有序。直到以天帝为首的诸神发动「窃天之战」，
+        撕下天道本源一角——<b>长生火</b>。天道自此残缺，而残缺的天道，会本能地自我修补。
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3>窃天之战</h3>
+        <p>一万八千年前，天帝弑天窃火，守火人一脉拼死守护，终因寡不敌众全族被灭。天帝窃得长生火飞升九重天，却发现自己与天道同残——他成了天道的一部分，也成了天罚的第一道枷锁。</p>
+      </article>
+      <article class="card">
+        <span class="card-num">02</span>
+        <h3>寿痕之狱</h3>
+        <p>窃寿者不死，但每活一日，天罚便在他们身上刻下一道寿痕。<b>寿痕满千</b>，将失去全部情感与记忆，化作「活着的枯骨」。长生不是救赎，是更大的囚笼。</p>
+      </article>
+      <article class="card">
+        <span class="card-num">03</span>
+        <h3>大清算</h3>
+        <p>每一万年一次，天道吞吸三界众生寿元以补全自身。一次清算，人间凋敝七成，冥土鬼满为患，天界诸神亦难幸免。上一次距今九百年——而故事，从这场清算了结后的废墟里开始。</p>
+      </article>
+      <article class="card card-accent">
+        <span class="card-num">04</span>
+        <h3>长生火</h3>
+        <p>天道本源一角，蕴含「补全」之力。守火人灭族之际，将它封印入最后的血脉——也就是主角的血脉。他不死，火不灭；火不灭，天道便无法完整。</p>
+        <p class="card-note">他的存亡，是三界最大的变数。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 三层天地 ================= -->
+  <section class="section section-alt" id="world">
+    <div class="section-head">
+      <p class="kicker">贰 · 三层天地</p>
+      <h2>天界 · 人间 · 冥土</h2>
+      <p class="lede">人间之人死，魂归冥土；冥土之魂亡，转生人间。两界互为阴阳、互为因果，构成完整的生死循环——而天界，凌驾其上收割。</p>
+    </div>
+
+    <div class="realms">
+      <article class="realm realm-heaven">
+        <header><span class="realm-tag">九重天</span><h3>天界</h3></header>
+        <p>诸神居所，长生者云集之地。九重天一层高过一层，一层冷过一层；越高，越接近「天」的真相。最高处为<b>天阙</b>——窃天之战后，天阙已空，无人能至。</p>
+        <ul class="pills"><li>天门</li><li>伪神诸仙</li><li>天帝·帝鸿</li><li>天阙</li></ul>
+      </article>
+      <article class="realm realm-mortal">
+        <header><span class="realm-tag">九州</span><h3>人间</h3></header>
+        <p>众生居所，红尘万丈。青州、兖州、冀州、豫州、扬州、荆州、徐州、梁州、雍州。江湖庙堂、仙门妖魔，恩怨情仇，生生不息。</p>
+        <ul class="pills"><li>烬石村</li><li>沧溟海</li><li>十万大山</li><li>大荒</li></ul>
+      </article>
+      <article class="realm realm-nether">
+        <header><span class="realm-tag">九幽</span><h3>冥土</h3></header>
+        <p>亡者归宿，轮回之所。九幽之下有<b>忘川</b>，忘川尽头有<b>轮回井</b>。冥土由冥君执掌——他是天地间最古老的存者之一，见证了窃天之战的全过程。</p>
+        <ul class="pills"><li>忘川</li><li>轮回井</li><li>冥君·无咎</li><li>摆渡人老舟</li></ul>
+      </article>
+    </div>
+
+    <div class="factions">
+      <h3 class="sub-head">五方势力</h3>
+      <div class="faction-grid">
+        <div class="faction"><b>天门</b><span>伪神联盟，表面替天行道，实则定期收割众生寿元以维持长生。</span></div>
+        <div class="faction"><b>冥府</b><span>执掌轮回。与天门貌合神离，冥君似知晓窃天之战全部真相，却从不开口。</span></div>
+        <div class="faction faction-hl"><b>守火人残部</b><span>不修长生法，只修燃火术——烧自己的命，护别人的天。</span></div>
+        <div class="faction"><b>妖族与古族</b><span>上古真神后裔，血脉残留神性。局外的棋子，也是可能被拉拢的变数。</span></div>
+        <div class="faction"><b>魔门</b><span>信奉「天寿可夺，人道自立」。与天门不共戴天，却共享「窃寿」的原罪。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 力量体系 ================= -->
+  <section class="section" id="power">
+    <div class="section-head">
+      <p class="kicker">叁 · 力量体系</p>
+      <h2>由凡入道，由道入窃</h2>
+      <p class="lede">凡人锤炼肉身，修士参悟法则，而踏入长生四境的那一刻起，你活着的每一天都在从别人的命里取。</p>
+    </div>
+
+    <div class="ladder">
+      <div class="tier tier-1">
+        <div class="tier-label"><span>凡人五境</span><small>炼体</small></div>
+        <ol class="tier-steps">
+          <li><b>淬体</b><i>力能扛鼎</i></li>
+          <li><b>凝气</b><i>气贯周身</i></li>
+          <li><b>开脉</b><i>感知灵气</i></li>
+          <li><b>通神</b><i>神念外放</i></li>
+          <li><b>破限</b><i>踏入超凡</i></li>
+        </ol>
+      </div>
+      <div class="tier tier-2">
+        <div class="tier-label"><span>入道三境</span><small>修仙</small></div>
+        <ol class="tier-steps">
+          <li><b>筑基</b><i>二百载</i></li>
+          <li><b>金丹</b><i>五百载</i></li>
+          <li><b>元婴</b><i>千载</i></li>
+        </ol>
+      </div>
+      <div class="tier tier-3">
+        <div class="tier-label"><span>长生四境</span><small>窃寿</small></div>
+        <ol class="tier-steps">
+          <li><b>地仙</b><i>窃五百载</i></li>
+          <li><b>天仙</b><i>窃三千载</i></li>
+          <li><b>金仙</b><i>窃万载</i></li>
+          <li><b>大罗</b><i>窃十万载</i></li>
+        </ol>
+      </div>
+      <div class="tier tier-4">
+        <div class="tier-label"><span>神话之境</span><small>伪神与真神</small></div>
+        <ol class="tier-steps">
+          <li><b>伪神</b><i>寿痕满身，须献祭众生</i></li>
+          <li><b>真神</b><i>与天道共生，沉睡天阙</i></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule"><b>寿痕</b><span>窃寿者的印记，满千道则人格尽失，沦为活尸。</span></div>
+      <div class="rule"><b>献祭</b><span>伪神以众生寿元抵偿自身寿痕——人间苦难的根源之一。</span></div>
+      <div class="rule"><b>燃火术</b><span>唯一不以「窃」为代价的力量：以自身寿元为薪，可燃尽寿痕、对抗天罚。</span></div>
+      <div class="rule"><b>补天</b><span>集齐长生火与寿元簿，方能补全天道的终极法门。</span></div>
+    </div>
+  </section>
+
+  <!-- ================= 分卷 ================= -->
+  <section class="section section-alt" id="volumes">
+    <div class="section-head">
+      <p class="kicker">肆 · 分卷规划</p>
+      <h2>五卷 · 三百章</h2>
+      <p class="lede">守火人末裔石烬，从清算废墟中崛起，最终以一己之命补全天、重立新天。</p>
+    </div>
+
+    <ol class="volumes">
+      <li class="volume volume-current">
+        <div class="volume-index">卷一</div>
+        <div class="volume-body">
+          <h3>废墟与火种<span class="volume-range">第 1–60 章</span></h3>
+          <p>大清算后的第九百年，青州边陲烬石村。石烬以凡人之身挣扎求生，因血脉中封印的长生火异动被天门与天罚盯上。烬石村被焚，养父炭翁殉道，他亡命青州，最终逃入十万大山，揭开自身身世的秘密，并于大荒决战中筑基、立誓逆天。</p>
+          <p class="volume-hook">卷末钩子：冥府之约——生死轮转的真相即将揭开。</p>
+          <a class="volume-link" href="#library" data-open-doc="volume1">阅读本卷 →</a>
+        </div>
+      </li>
+      <li class="volume">
+        <div class="volume-index">卷二</div>
+        <div class="volume-body">
+          <h3>冥府之约<span class="volume-range">第 61–120 章</span></h3>
+          <p>石烬渡忘川入九幽，结识冥君·无咎，重逢被贬的洛清霜。冥府与天门暗战爆发，二人联手斩执寿使者司命，于轮回井畔结丹；冥君揭开窃天之战影像一角。</p>
+        </div>
+      </li>
+      <li class="volume">
+        <div class="volume-index">卷三</div>
+        <div class="volume-body">
+          <h3>窃天遗史<span class="volume-range">第 121–180 章</span></h3>
+          <p>石烬逆行登天，目睹伪神「献祭」维持长生的真相，逐步拼出窃天之战全貌：帝鸿并非为长生而窃天，而是为「救天」剜了天心；大清算实为天道苟延残喘的自保。</p>
+        </div>
+      </li>
+      <li class="volume">
+        <div class="volume-index">卷四</div>
+        <div class="volume-body">
+          <h3>大清算<span class="volume-range">第 181–240 章</span></h3>
+          <p>九百年之期已至，天罚提前降临，三界浩劫：人间成灰、冥府崩坏、天界自噬。石烬燃命直上九重天，于天阙二战帝鸿，目睹万古枭雄寿痕爆发、悲壮陨落。</p>
+        </div>
+      </li>
+      <li class="volume">
+        <div class="volume-index">卷五</div>
+        <div class="volume-body">
+          <h3>补天<span class="volume-range">第 241–300 章</span></h3>
+          <p>石烬与洛清霜以双火为薪补天，冥君散尽万载修为化作补天之桥。补天功成、三界复苏。新天之下，寿元自然流转，无人再窃，守火人之火代代相传。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= 卷宗（阅读器） ================= -->
+  <section class="section" id="library">
+    <div class="section-head">
+      <p class="kicker">伍 · 卷宗</p>
+      <h2>在线阅读</h2>
+      <p class="lede">下列文稿直接读取仓库中的 Markdown 原文，改稿即时可见。</p>
+    </div>
+
+    <div class="reader">
+      <div class="reader-tabs" role="tablist" aria-label="文稿选择">
+        <button role="tab" class="reader-tab" data-doc="background" aria-selected="false">
+          <b>故事背景设定</b><small>世界架构 · 长生之秘 · 势力</small>
+        </button>
+        <button role="tab" class="reader-tab" data-doc="outline" aria-selected="false">
+          <b>章节大纲</b><small>全 300 章 · 五卷梗概</small>
+        </button>
+        <button role="tab" class="reader-tab" data-doc="volume1" aria-selected="false">
+          <b>第一卷 · 废墟与火种</b><small>正文卷一</small>
+        </button>
+      </div>
+
+      <div class="reader-body">
+        <aside class="reader-toc" id="reader-toc" aria-label="目录">
+          <div class="toc-head">目录</div>
+          <nav id="toc-list"></nav>
+        </aside>
+        <article class="reader-content" id="reader-content" role="tabpanel" aria-live="polite">
+          <p class="reader-hint">请选择上方任一文稿开始阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-quote">「我烧自己的命，护别人的天。」</p>
+  <p class="footer-meta">《长生劫》创作工程 · 设定与大纲均为骨架，细节可在写作中自由调整。</p>
+</footer>
+
+<button class="to-top" id="to-top" aria-label="回到顶部" hidden>↑</button>
+
+<script src="assets/markdown.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
